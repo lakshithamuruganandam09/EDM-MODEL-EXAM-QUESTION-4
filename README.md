@@ -52,3 +52,5 @@ To sketch the given drawing with dimensions using Fusion 360 tool.
 
 
 ## RESULT
+
+Thus, the given sketch is drawn and drafted using Fusion 360 tool.
