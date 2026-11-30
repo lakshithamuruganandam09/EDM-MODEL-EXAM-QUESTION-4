@@ -1,7 +1,5 @@
 # EDM-MODEL-EXAM-QUESTION-4
 
-## DATE:
-
 
 ## AIM
 
